@@ -1,31 +1,23 @@
 # agent-plugins
 
-Public Tau Balance **Agent Plugin** repo for customer-facing environments.
+Public Tau Balance Agent Plugins for customer-facing environments.
 
-## What this repo is
+## Install
 
-App-core deploy stamps one folder per environment under `envs/<env>/`.
-Each of those folders is an installable Agent Plugin (Cursor / Claude Code).
-The repository root is **not** the plugin.
+Use a folder under `envs/`, not this repo root. Each `envs/<env>/` directory that contains `plugin.json` is the plugin. There is no separate download.
 
-## What to install
+If `envs/` is empty, that environment has not been stamped by an app-core deploy yet.
 
-Install the `envs/<env>/` folder for your environment (the directory that contains `plugin.json`).
-There is no separate npm/pip/zip package; the folder is the plugin.
+Use the folder URL as the Agent Plugin install target in Cursor or Claude Code, or open `/agent-setup` in the app and follow the prompt. Then finish browser OAuth.
 
-When no `envs/` folders appear yet, that environment has not been stamped by an app-core deploy.
+MCP only: read the URL from that folder's `mcp.json`.
 
-## What is inside `envs/<env>/`
+## Inside `envs/<env>/`
 
-- `plugin.json` / `.claude-plugin/plugin.json` — plugin metadata
-- `mcp.json` / `.mcp.json` — MCP URL for that environment
-- `agents.md` — setup notes for hosts that read agents.md
-- `skills/connect-grover-mcp/` — thin pointer to use live MCP tools
-- `README.md` — short install notes for that env
+- `plugin.json` / `.claude-plugin/plugin.json`
+- `mcp.json` / `.mcp.json`
+- `agents.md`
+- `skills/connect-grover-mcp/`
+- `README.md`
 
-## How to connect
-
-1. **Recommended:** install the `envs/<env>/` folder as an Agent Plugin, then finish browser OAuth.
-2. **Alternative:** add MCP directly (no plugin) using the MCP URL in that folder's `mcp.json`.
-
-After connect, use MCP tools for guides and workflows. The thin skill files are setup pointers only.
+After connect, use MCP tools for guides. Files under `skills/` are setup pointers only.
