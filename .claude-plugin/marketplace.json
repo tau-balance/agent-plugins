@@ -1,0 +1,17 @@
+{
+  "name": "tau-balance-agents",
+  "description": "Tau Balance Agent Plugins. One install id per environment.",
+  "owner": {
+    "name": "Tau Balance",
+    "url": "https://www.taubalance.com"
+  },
+  "plugins": [
+    {
+      "name": "tau-balance-agent-alpha",
+      "displayName": "Tau Balance (alpha)",
+      "description": "Connect Tau Balance MCP for the alpha environment.",
+      "source": "./envs/alpha",
+      "version": "1.0.0"
+    }
+  ]
+}
