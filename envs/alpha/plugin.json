@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tau-balance-agent-alpha",
+  "displayName": "Tau Balance (alpha)",
+  "version": "1.0.0",
+  "description": "Tau Balance (alpha). MCP config plus a thin setup pointer. Use MCP tools for live guides.",
+  "author": {
+    "name": "Tau Balance"
+  },
+  "homepage": "https://www.taubalance.com",
+  "repository": "https://github.com/tau-balance/agent-plugins",
+  "keywords": [
+    "tau-balance",
+    "mcp",
+    "optimizer",
+    "alpha"
+  ]
+}
